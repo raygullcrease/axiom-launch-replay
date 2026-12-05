@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Replay timeline keeps zoom level when a new frame lands
+- Export path is remembered between sessions
+
 ## v1.0.0 — 2026-11-06
 
 - First public Windows build: `Lemma-setup.exe`, one file, no installer
