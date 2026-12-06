@@ -9,6 +9,15 @@ A maintenance release.
 - Replay scrubbing stays smooth on 10-minute matches
 - Hotkey legend can be collapsed from the settings screen
 
+## 1.2.0 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Replay scrubbing stays smooth on 10-minute matches
+- Hotkey legend can be collapsed from the settings screen
+
 ## 1.1.0 — 05 December 2026
 
 A maintenance release.
