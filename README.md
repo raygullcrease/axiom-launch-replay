@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/price-%240%20forever-ff9f0a?style=flat-square" alt="Price: $0 forever">
-  <img src="https://img.shields.io/badge/build-v1.1.0-32d74b?style=flat-square" alt="Build: v1.1.0">
+  <img src="https://img.shields.io/badge/build-v1.2.0-32d74b?style=flat-square" alt="Build: v1.2.0">
   <img src="https://img.shields.io/badge/login-none-1c1c1e?style=flat-square" alt="Login: none">
   <img src="https://img.shields.io/badge/added%20fees-0%25-1c1c1e?style=flat-square" alt="Added fees: 0%">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-5e5ce6?style=flat-square" alt="MIT license"></a>
