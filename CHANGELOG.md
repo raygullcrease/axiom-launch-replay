@@ -43,3 +43,14 @@ A maintenance release.
 ## v0.1.0 — 2026-10-21
 
 - Project skeleton and README
+
+
+## 1.2.8 — 09 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Replay export keeps the highlight markers set in the timeline
+- Settings screen opens instantly with long replays
+
