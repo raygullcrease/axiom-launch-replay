@@ -54,6 +54,15 @@ A maintenance release.
 - Replay timeline keeps markers after an undo
 - Settings screen loads instantly with long sessions
 
+## 1.2.9 — 10 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Replay timeline keeps markers after an undo
+- Settings screen loads instantly with long sessions
+
 ## 1.2.8 — 09 December 2026
 
 A maintenance release.
