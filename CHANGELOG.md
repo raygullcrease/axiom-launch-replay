@@ -45,6 +45,15 @@ A maintenance release.
 - Project skeleton and README
 
 
+## 1.3.1 — 18 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Replay export keeps highlight markers set in the timeline
+- Settings screen loads instantly with long replays
+
 ## 1.3.0 — 13 December 2026
 
 A maintenance release.
