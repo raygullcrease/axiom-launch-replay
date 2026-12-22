@@ -45,6 +45,15 @@ A maintenance release.
 - Project skeleton and README
 
 
+## 1.3.2 — 22 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Replay timeline keeps zoom on long matches
+- Export queue processes while minimized
+
 ## 1.3.1 — 18 December 2026
 
 A maintenance release.
